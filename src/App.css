@@ -1,6 +1,6 @@
 /* App.css */
 .app-container {
-  max-width: 600px;
+  max-width: 100%;
   margin: 0 auto;
   padding: 2rem;
   font-family: Arial, sans-serif;
@@ -10,19 +10,21 @@
 .form-container {
   display: flex;
   flex-direction: column;
+  width: 100%;
 }
 
 label {
   margin-top: 1rem;
-  margin-left: auto;
+  margin-left: 0rem;
 }
 
 input, select {
   padding: 0.5rem;
   margin-top: 1rem;
-  margin-right: 2rem;
-  margin-left: 2rem;
+  margin-right: 1rem;
+  margin-left:0rem;
 }
+
 
 button {
   margin-top: 1.5rem;
@@ -42,4 +44,16 @@ button {
   color: green;
   font-weight: bold;
   margin-top: 1rem;
+}
+.first-name {
+  margin-left: 2.6rem;
+}
+.last-name {
+  margin-left: 2.7rem;
+}
+.email-name {
+  margin-left: 5rem;
+}
+.age-name {
+  margin-left: 5.8rem;
 }

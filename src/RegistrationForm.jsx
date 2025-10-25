@@ -55,6 +55,7 @@ function RegistrationForm() {
       type="text"
       value={firstName}
       onChange={(e) => setFirstName(e.target.value)} 
+      className='first-name'
     />
     {errors.firstName && <p className="error">{errors.firstName}</p>}
     <br />
@@ -63,23 +64,27 @@ function RegistrationForm() {
         type="text"
         value={lastName}
         onChange={(e) => setLastName(e.target.value)}
+        className='last-name'
       />
       {errors.lastName && <p className="error">{errors.lastName}</p>}
       <br />
+      <div className='form-group'>
       <label>Email:</label>
       <input
         type="email"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
+        className='email-name'
       />
+      </div>
       {errors.email && <p className="error">{errors.email}</p>}
-      <br />  
-      <br />
+       
       <label>Age:</label>
       <input
         type="number"
         value={age}
         onChange={(e) => setAge(e.target.value)}
+        className='age-name'
       />
       {errors.age && <p className="error">{errors.age}</p>}
       <br />
